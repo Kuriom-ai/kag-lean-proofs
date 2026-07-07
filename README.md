@@ -54,7 +54,7 @@ KAG Framework Paper:
 **Knowledge Authorization Governance: A Framework for Pre-Execution 
 Authorization Grounded in Validated Organizational Knowledge**  
 DOI: [10.5281/zenodo.21245944](https://doi.org/10.5281/zenodo.21245944)
-
+Lean 4 Formal Proofs DOI: 10.5281/zenodo.21246407
 ---
 
 ## Citation
@@ -65,7 +65,8 @@ DOI: [10.5281/zenodo.21245944](https://doi.org/10.5281/zenodo.21245944)
   title     = {KAG Framework -- Lean 4 Formal Verification},
   year      = {2026},
   publisher = {Zenodo},
-  url       = {https://github.com/Kuriom-ai/kag-lean-proofs}
+  doi       = {10.5281/zenodo.21246407},
+  url       = {https://zenodo.org/records/21246407}
 }
 ```
 
